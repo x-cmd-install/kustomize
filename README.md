@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,222 · **Forks**: 2,448 · **Open issues**: 2,537 · **Contributors**: 853
+- **Stars**: 12,222 · **Forks**: 2,447 · **Open issues**: 2,537 · **Contributors**: 852
 
 ## Totals (cumulative)
 
-- **Releases**: 288 · **Merged PRs**: 2963 · **Open PRs**: 67 · **Closed issues**: 2405 · **Open issues**: 132 · **Commits**: 7235
+- **Releases**: 288 · **Merged PRs**: 2963 · **Open PRs**: 68 · **Closed issues**: 2405 · **Open issues**: 132 · **Commits**: 7235
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 9 | 18 | 2 | 1 | 12 |
-| last60d | 2026-09-29 | 8 | 27 | 23 | 2 | 8 | 31 |
-| 90d | 2026-08-30 | 8 | 49 | 34 | 5 | 11 | 57 |
-| last180d | 2026-06-01 | 8 | 70 | 49 | 14 | 16 | 80 |
-| 360d | 2025-12-03 | 12 | 98 | 60 | 33 | 27 | 112 |
-| last720d | 2024-12-08 | 28 | 163 | 66 | 110 | 36 | 350 |
+| 30d | 2026-10-30 | 0 | 9 | 19 | 2 | 1 | 12 |
+| last60d | 2026-09-30 | 8 | 23 | 21 | 2 | 7 | 31 |
+| 90d | 2026-08-31 | 8 | 49 | 35 | 4 | 11 | 57 |
+| last180d | 2026-06-02 | 8 | 70 | 49 | 14 | 16 | 80 |
+| 360d | 2025-12-04 | 12 | 98 | 61 | 33 | 27 | 112 |
+| last720d | 2024-12-09 | 28 | 163 | 67 | 110 | 36 | 350 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for kustomize lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:56:09Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:40:02Z._
