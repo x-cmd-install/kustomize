@@ -1,50 +1,22 @@
-- repo: manjaro_stable
-  subrepo: extra
+- repo: homebrew
   srcname: kustomize
-  binname: kustomize
   visiblename: kustomize
-  version: 5.8.3
-  origversion: 5.8.3-1
-  status: newest
+  version: HEAD
+  origversion: null
+  status: rolling
   summary: Template-free customization of Kubernetes YAML manifests
-  licenses:
-    - Apache-2.0
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: kustomize
-  binname: kustomize
-  visiblename: kustomize
-  version: 5.8.3
-  origversion: 5.8.3-1
-  status: newest
-  summary: Template-free customization of Kubernetes YAML manifests
-  licenses:
-    - Apache-2.0
 - repo: wakemeops
   subrepo: devops
   binname: kustomize
   visiblename: kustomize
-  version: 5.4.3
-  origversion: 5.4.3-1~ops2deb
+  version: 4.5.1
+  origversion: 4.5.1-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
 - repo: alpine_3_18
   subrepo: community
   srcname: kustomize
-  binname: kustomize-bash-completion
-  visiblename: kustomize-bash-completion
-  version: 5.0.2
-  origversion: 5.0.2-r4
-  status: outdated
-  summary: Bash completions for kustomize
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_18
-  subrepo: community
-  srcname: kustomize
   binname: kustomize
   visiblename: kustomize
   version: 5.0.2
@@ -58,6 +30,19 @@
 - repo: alpine_3_18
   subrepo: community
   srcname: kustomize
+  binname: kustomize-bash-completion
+  visiblename: kustomize-bash-completion
+  version: 5.0.2
+  origversion: 5.0.2-r4
+  status: outdated
+  summary: Bash completions for kustomize
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_18
+  subrepo: community
+  srcname: kustomize
   binname: kustomize-fish-completion
   visiblename: kustomize-fish-completion
   version: 5.0.2
@@ -107,6 +92,21 @@
     - michal@polanski.me
   licenses:
     - Apache-2.0
+- repo: kali_rolling
+  subrepo: main
+  srcname: kustomize
+  binnames:
+    - kustomize
+    - golang-k8s-sigs-kustomize-dev
+  visiblename: kustomize
+  version: 5.8.1
+  origversion: 5.8.1+ds-1
+  status: outdated
+  maintainers:
+    - team+kubernetes@tracker.debian.org
+    - arthurbdiniz@gmail.com
+  categories:
+    - misc
 - repo: alpine_3_19
   subrepo: community
   srcname: kustomize
@@ -388,6 +388,58 @@
   version: 5.8.1
   origversion: 5.8.1-r4
   status: outdated
+  summary: Zsh completions for kustomize
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: kustomize
+  binname: kustomize
+  visiblename: kustomize
+  version: 5.8.3
+  origversion: 5.8.3-r0
+  status: newest
+  summary: Template-free customization of Kubernetes YAML manifests
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: kustomize
+  binname: kustomize-bash-completion
+  visiblename: kustomize-bash-completion
+  version: 5.8.3
+  origversion: 5.8.3-r0
+  status: newest
+  summary: Bash completions for kustomize
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: kustomize
+  binname: kustomize-fish-completion
+  visiblename: kustomize-fish-completion
+  version: 5.8.3
+  origversion: 5.8.3-r0
+  status: newest
+  summary: Fish completions for kustomize
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: kustomize
+  binname: kustomize-zsh-completion
+  visiblename: kustomize-zsh-completion
+  version: 5.8.3
+  origversion: 5.8.3-r0
+  status: newest
   summary: Zsh completions for kustomize
   maintainers:
     - michal@polanski.me
@@ -470,6 +522,50 @@
   origversion: 5.8.3-1
   status: newest
   summary: Template-free customization of Kubernetes YAML manifests
+  licenses:
+    - Apache-2.0
+- repo: chimera
+  subrepo: user
+  srcname: kustomize
+  binname: kustomize
+  visiblename: kustomize
+  version: 5.8.3
+  origversion: 5.8.3-r0
+  status: newest
+  summary: Customization of kubernetes YAML configurations
+  licenses:
+    - Apache-2.0
+- repo: chimera
+  subrepo: user
+  srcname: kustomize
+  binname: kustomize-bashcomp
+  visiblename: kustomize-bashcomp
+  version: 5.8.3
+  origversion: 5.8.3-r0
+  status: newest
+  summary: Customization of kubernetes YAML configurations (bash completions)
+  licenses:
+    - Apache-2.0
+- repo: chimera
+  subrepo: user
+  srcname: kustomize
+  binname: kustomize-fishcomp
+  visiblename: kustomize-fishcomp
+  version: 5.8.3
+  origversion: 5.8.3-r0
+  status: newest
+  summary: Customization of kubernetes YAML configurations (fish completions)
+  licenses:
+    - Apache-2.0
+- repo: chimera
+  subrepo: user
+  srcname: kustomize
+  binname: kustomize-zshcomp
+  visiblename: kustomize-zshcomp
+  version: 5.8.3
+  origversion: 5.8.3-r0
+  status: newest
+  summary: Customization of kubernetes YAML configurations (zsh completions)
   licenses:
     - Apache-2.0
 - repo: chocolatey
@@ -601,17 +697,6 @@
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0
   categories:
     - Unspecified
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: kustomize
-  binname: kustomize
-  visiblename: kustomize
-  version: 5.8.3
-  origversion: 5.8.3-1
-  status: newest
-  summary: Template-free customization of Kubernetes YAML manifests
-  licenses:
-    - Apache-2.0
 - repo: fedora_43
   subrepo: release
   srcname: kustomize
@@ -692,12 +777,21 @@
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0
   categories:
     - Unspecified
+- repo: wakemeops
+  subrepo: devops
+  binname: kustomize
+  visiblename: kustomize
+  version: 4.4.1
+  origversion: 4.4.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: freebsd
   srcname: sysutils/kustomize
   binname: kustomize
   visiblename: sysutils/kustomize
   version: 5.8.0
-  origversion: 5.8.0_15
+  origversion: 5.8.0_16
   status: outdated
   summary: Kustomize simplifies resource management with customizable overlays
   maintainers:
@@ -711,28 +805,6 @@
   origversion: null
   status: newest
   summary: Template-free customization of Kubernetes YAML manifests
-- repo: homebrew
-  srcname: kustomize
-  visiblename: kustomize
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Template-free customization of Kubernetes YAML manifests
-- repo: kali_rolling
-  subrepo: main
-  srcname: kustomize
-  binnames:
-    - kustomize
-    - golang-k8s-sigs-kustomize-dev
-  visiblename: kustomize
-  version: 5.8.1
-  origversion: 5.8.1+ds-1
-  status: outdated
-  maintainers:
-    - team+kubernetes@tracker.debian.org
-    - arthurbdiniz@gmail.com
-  categories:
-    - misc
 - repo: macports
   srcname: devel/kustomize
   binname: kustomize
@@ -749,6 +821,39 @@
     - Apache-2
   categories:
     - devel
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: kustomize
+  binname: kustomize
+  visiblename: kustomize
+  version: 5.8.3
+  origversion: 5.8.3-1
+  status: newest
+  summary: Template-free customization of Kubernetes YAML manifests
+  licenses:
+    - Apache-2.0
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: kustomize
+  binname: kustomize
+  visiblename: kustomize
+  version: 5.8.3
+  origversion: 5.8.3-1
+  status: newest
+  summary: Template-free customization of Kubernetes YAML manifests
+  licenses:
+    - Apache-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: kustomize
+  binname: kustomize
+  visiblename: kustomize
+  version: 5.8.3
+  origversion: 5.8.3-1
+  status: newest
+  summary: Template-free customization of Kubernetes YAML manifests
+  licenses:
+    - Apache-2.0
 - repo: nix_stable_24_05
   srcname: kustomize
   visiblename: kustomize
@@ -952,21 +1057,6 @@
     - mail@saschagrunert.de
   licenses:
     - Apache-2.0
-- repo: raspbian_testing
-  subrepo: main
-  srcname: kustomize
-  binnames:
-    - kustomize
-    - golang-k8s-sigs-kustomize-dev
-  visiblename: kustomize
-  version: 5.8.1
-  origversion: 5.8.1+ds-1
-  status: outdated
-  maintainers:
-    - team+kubernetes@tracker.debian.org
-    - arthurbdiniz@gmail.com
-  categories:
-    - misc
 - repo: nix_stable_26_05
   srcname: kustomize_3
   visiblename: kustomize_3
@@ -983,6 +1073,51 @@
   licenses:
     - Apache-2.0
 - repo: nix_stable_26_05
+  srcname: kustomize_4
+  visiblename: kustomize_4
+  version: 4.5.7
+  origversion: null
+  status: legacy
+  summary: Customization of kubernetes YAML configurations
+  maintainers:
+    - m@cdagostino.io
+    - vincent@sbr.pm
+    - francesco@zanini.me
+    - dr.elhombrechile@gmail.com
+    - mail@saschagrunert.de
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: kustomize
+  visiblename: kustomize
+  version: 5.8.3
+  origversion: null
+  status: newest
+  summary: Customization of kubernetes YAML configurations
+  maintainers:
+    - m@cdagostino.io
+    - vincent@sbr.pm
+    - francesco@zanini.me
+    - dr.elhombrechile@gmail.com
+    - mail@saschagrunert.de
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: kustomize_3
+  visiblename: kustomize_3
+  version: 3.10.0
+  origversion: null
+  status: legacy
+  summary: Customization of kubernetes YAML configurations
+  maintainers:
+    - m@cdagostino.io
+    - vincent@sbr.pm
+    - francesco@zanini.me
+    - dr.elhombrechile@gmail.com
+    - mail@saschagrunert.de
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
   srcname: kustomize_4
   visiblename: kustomize_4
   version: 4.5.7
@@ -1085,17 +1220,6 @@
     - Apache-2.0
   categories:
     - System/Management
-- repo: parabola
-  subrepo: extra
-  srcname: kustomize
-  binname: kustomize
-  visiblename: kustomize
-  version: 5.8.3
-  origversion: 5.8.3-1
-  status: newest
-  summary: Template-free customization of Kubernetes YAML manifests
-  licenses:
-    - Apache-2.0
 - repo: parrot
   subrepo: parrot-updates/main
   srcname: kustomize
@@ -1150,6 +1274,21 @@
   visiblename: kustomize
   version: 5.6.0
   origversion: 5.6.0+ds-1
+  status: outdated
+  maintainers:
+    - team+kubernetes@tracker.debian.org
+    - arthurbdiniz@gmail.com
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: kustomize
+  binnames:
+    - kustomize
+    - golang-k8s-sigs-kustomize-dev
+  visiblename: kustomize
+  version: 5.8.1
+  origversion: 5.8.1+ds-1
   status: outdated
   maintainers:
     - team+kubernetes@tracker.debian.org
@@ -1240,6 +1379,19 @@
     - arthurbdiniz@gmail.com
   categories:
     - universe/misc
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: kustomize
+  binname: kustomize
+  visiblename: kustomize
+  version: 5.8.3
+  origversion: 5.8.3_1
+  status: newest
+  summary: Template-free customization of Kubernetes YAML manifests
+  maintainers:
+    - aaron@duxler.at
+  licenses:
+    - Apache-2.0
 - repo: wakemeops
   subrepo: devops
   binname: kustomize
@@ -1309,6 +1461,15 @@
   visiblename: kustomize
   version: 5.5.0
   origversion: 5.5.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kustomize
+  visiblename: kustomize
+  version: 5.4.3
+  origversion: 5.4.3-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -1462,24 +1623,6 @@
   visiblename: kustomize
   version: 4.5.2
   origversion: 4.5.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kustomize
-  visiblename: kustomize
-  version: 4.5.1
-  origversion: 4.5.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kustomize
-  visiblename: kustomize
-  version: 4.4.1
-  origversion: 4.4.1-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
