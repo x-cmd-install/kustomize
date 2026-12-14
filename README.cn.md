@@ -47,7 +47,7 @@ x install kustomize
 
 ## 流行度
 
-- **Star**: 12,232 · **Fork**: 2,450 · **开放 issue**: 2,539 · **贡献者**: 860
+- **Star**: 12,235 · **Fork**: 2,450 · **开放 issue**: 2,539 · **贡献者**: 860
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install kustomize
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 4 | 21 | 2 | 2 | 3 |
-| last60d | 2026-10-14 | 0 | 13 | 30 | 2 | 4 | 12 |
-| 90d | 2026-09-14 | 8 | 30 | 42 | 4 | 13 | 34 |
-| last180d | 2026-06-16 | 8 | 70 | 57 | 13 | 16 | 77 |
-| 360d | 2025-12-18 | 12 | 98 | 71 | 32 | 28 | 110 |
-| last720d | 2024-12-23 | 28 | 162 | 77 | 108 | 38 | 343 |
+| 30d | 2026-11-14 | 0 | 4 | 20 | 2 | 2 | 3 |
+| last60d | 2026-10-15 | 0 | 13 | 30 | 2 | 4 | 12 |
+| 90d | 2026-09-15 | 8 | 30 | 42 | 3 | 13 | 34 |
+| last180d | 2026-06-17 | 8 | 70 | 57 | 13 | 16 | 77 |
+| 360d | 2025-12-19 | 12 | 98 | 71 | 32 | 28 | 110 |
+| last720d | 2024-12-24 | 28 | 162 | 77 | 107 | 38 | 343 |
 
 ## Release 资产
 
@@ -78,6 +78,24 @@ x install kustomize
 | [kustomize_v5.8.3_windows_amd64.zip](https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize/v5.8.3/kustomize_v5.8.3_windows_amd64.zip) | 5.0 MiB | `native/win/x64` |
 | [kustomize_v5.8.3_windows_arm64.zip](https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize/v5.8.3/kustomize_v5.8.3_windows_arm64.zip) | 4.4 MiB | `native/win/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/kustomize) 上共有 **130** 个发行版报告此项目。**24** 个 ✅ 已是最新上游版本，**61** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `5.8.1` | ⚠️ outdated |
+| Debian 14 | `5.8.1` | ⚠️ outdated |
+| Debian 13 | `5.6.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `5.8.0` | ⚠️ outdated |
+| Arch | `5.8.3` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Fedora rawhide | `5.8.1` | ⚠️ outdated |
+| Nix unstable | `5.8.3` | ✅ latest |
+| Void | `5.8.3` | ✅ latest |
+| Alpine edge | `5.8.3` | ✅ latest |
+| openSUSE Tumbleweed | `5.8.3` | ✅ latest |
+
 ## 改进这些数据
 
 kustomize 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `kustomize` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -87,4 +105,4 @@ kustomize 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T14:14:20Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T14:13:54Z._
