@@ -14,15 +14,15 @@ x install kustomize
 
 ## 代码洞察
 
-合计: **172,562** 行代码（覆盖前 5 种语言、共 **1073** 个文件）。
+合计: **193,428** 行代码（覆盖前 5 种语言、共 **1080** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 139,548 | 13,034 | 12,403 | 787 |
-| Json | 26,112 | 0 | 23 | 13 |
+| Go | 141,753 | 13,077 | 12,541 | 793 |
+| Json | 44,766 | 0 | 23 | 14 |
 | Yaml | 3,742 | 346 | 100 | 211 |
 | Sh | 1,912 | 400 | 368 | 35 |
-| Makefile | 555 | 128 | 178 | 27 |
+| Makefile | 562 | 128 | 179 | 27 |
 
 ## OpenSSF Scorecard 评分
 
@@ -42,27 +42,27 @@ x install kustomize
 ## 发布
 
 - **最新版本**: `kustomize/v5.8.3` (2026-10-08)
-- **最近提交**: 2026-11-25
+- **最近提交**: 2026-12-15
 - **Release 含资产**: 9 个
 
 ## 流行度
 
-- **Star**: 12,235 · **Fork**: 2,450 · **开放 issue**: 2,539 · **贡献者**: 860
+- **Star**: 12,235 · **Fork**: 2,451 · **开放 issue**: 2,539 · **贡献者**: 860
 
 ## 累计统计
 
-- **发布数**: 288 · **已合并 PR**: 2964 · **开放 PR**: 78 · **已关闭 issue**: 2405 · **开放 issue**: 134 · **提交数**: 7235
+- **发布数**: 288 · **已合并 PR**: 2965 · **开放 PR**: 78 · **已关闭 issue**: 2405 · **开放 issue**: 134 · **提交数**: 7237
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 4 | 20 | 2 | 2 | 3 |
-| last60d | 2026-10-15 | 0 | 13 | 30 | 2 | 4 | 12 |
-| 90d | 2026-09-15 | 8 | 30 | 42 | 3 | 13 | 34 |
-| last180d | 2026-06-17 | 8 | 70 | 57 | 13 | 16 | 77 |
-| 360d | 2025-12-19 | 12 | 98 | 71 | 32 | 28 | 110 |
-| last720d | 2024-12-24 | 28 | 162 | 77 | 107 | 38 | 343 |
+| 30d | 2026-11-15 | 0 | 4 | 20 | 2 | 2 | 3 |
+| last60d | 2026-10-16 | 0 | 11 | 31 | 2 | 4 | 12 |
+| 90d | 2026-09-16 | 8 | 30 | 43 | 2 | 13 | 34 |
+| last180d | 2026-06-18 | 8 | 70 | 57 | 13 | 16 | 78 |
+| 360d | 2025-12-20 | 12 | 99 | 71 | 32 | 28 | 111 |
+| last720d | 2024-12-25 | 28 | 163 | 77 | 107 | 38 | 345 |
 
 ## Release 资产
 
@@ -78,24 +78,6 @@ x install kustomize
 | [kustomize_v5.8.3_windows_amd64.zip](https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize/v5.8.3/kustomize_v5.8.3_windows_amd64.zip) | 5.0 MiB | `native/win/x64` |
 | [kustomize_v5.8.3_windows_arm64.zip](https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize/v5.8.3/kustomize_v5.8.3_windows_arm64.zip) | 4.4 MiB | `native/win/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/kustomize) 上共有 **130** 个发行版报告此项目。**24** 个 ✅ 已是最新上游版本，**61** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `5.8.1` | ⚠️ outdated |
-| Debian 14 | `5.8.1` | ⚠️ outdated |
-| Debian 13 | `5.6.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `5.8.0` | ⚠️ outdated |
-| Arch | `5.8.3` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Fedora rawhide | `5.8.1` | ⚠️ outdated |
-| Nix unstable | `5.8.3` | ✅ latest |
-| Void | `5.8.3` | ✅ latest |
-| Alpine edge | `5.8.3` | ✅ latest |
-| openSUSE Tumbleweed | `5.8.3` | ✅ latest |
-
 ## 改进这些数据
 
 kustomize 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `kustomize` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -105,4 +87,4 @@ kustomize 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T14:13:54Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T20:27:40Z._
