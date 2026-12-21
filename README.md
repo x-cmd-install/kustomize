@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 2 | 14 | 2 | 3 | 3 |
-| last60d | 2026-10-21 | 0 | 9 | 31 | 2 | 5 | 12 |
-| 90d | 2026-09-21 | 8 | 29 | 39 | 2 | 14 | 34 |
-| last180d | 2026-06-23 | 8 | 69 | 54 | 12 | 17 | 78 |
-| 360d | 2025-12-25 | 12 | 98 | 61 | 32 | 29 | 111 |
-| last720d | 2024-12-30 | 28 | 163 | 64 | 108 | 38 | 345 |
+| 30d | 2026-11-21 | 0 | 2 | 14 | 1 | 3 | 0 |
+| last60d | 2026-10-22 | 0 | 9 | 30 | 2 | 4 | 12 |
+| 90d | 2026-09-22 | 8 | 29 | 38 | 2 | 14 | 31 |
+| last180d | 2026-06-24 | 8 | 69 | 54 | 12 | 17 | 77 |
+| 360d | 2025-12-26 | 12 | 98 | 61 | 32 | 29 | 111 |
+| last720d | 2024-12-31 | 28 | 163 | 64 | 108 | 38 | 345 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for kustomize lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:01:02Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:40:23Z._
