@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,243 · **Forks**: 2,457 · **Open issues**: 2,541 · **Contributors**: 863
+- **Stars**: 12,244 · **Forks**: 2,458 · **Open issues**: 2,542 · **Contributors**: 863
 
 ## Totals (cumulative)
 
-- **Releases**: 288 · **Merged PRs**: 2966 · **Open PRs**: 72 · **Closed issues**: 2411 · **Open issues**: 130 · **Commits**: 7238
+- **Releases**: 288 · **Merged PRs**: 2966 · **Open PRs**: 74 · **Closed issues**: 2411 · **Open issues**: 131 · **Commits**: 7238
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 20 | 2 | 2 | 1 |
-| last60d | 2026-10-29 | 0 | 10 | 38 | 3 | 4 | 11 |
-| 90d | 2026-09-29 | 8 | 28 | 43 | 3 | 11 | 24 |
-| last180d | 2026-07-01 | 8 | 69 | 61 | 12 | 17 | 77 |
-| 360d | 2026-01-02 | 12 | 99 | 68 | 34 | 27 | 111 |
-| last720d | 2025-01-07 | 28 | 161 | 71 | 109 | 37 | 346 |
+| 30d | 2026-11-29 | 0 | 0 | 22 | 2 | 3 | 1 |
+| last60d | 2026-10-30 | 0 | 10 | 40 | 3 | 5 | 11 |
+| 90d | 2026-09-30 | 8 | 24 | 42 | 3 | 11 | 24 |
+| last180d | 2026-07-02 | 8 | 69 | 63 | 12 | 18 | 77 |
+| 360d | 2026-01-03 | 12 | 99 | 70 | 34 | 28 | 111 |
+| last720d | 2025-01-08 | 28 | 161 | 73 | 109 | 38 | 344 |
 
 ## Release assets
 
@@ -78,24 +78,6 @@ Lowest-scoring checks:
 | [kustomize_v5.8.3_windows_amd64.zip](https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize/v5.8.3/kustomize_v5.8.3_windows_amd64.zip) | 5.0 MiB | `native/win/x64` |
 | [kustomize_v5.8.3_windows_arm64.zip](https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize/v5.8.3/kustomize_v5.8.3_windows_arm64.zip) | 4.4 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **130** distros on [repology.org](https://repology.org/project/kustomize). **24** are ✅ on the latest upstream release, **61** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `5.8.1` | ⚠️ outdated |
-| Debian 14 | `5.8.1` | ⚠️ outdated |
-| Debian 13 | `5.6.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `5.8.0` | ⚠️ outdated |
-| Arch | `5.8.3` | ✅ latest |
-| Homebrew | `5.8.3` | ✅ latest |
-| Fedora rawhide | `5.8.1` | ⚠️ outdated |
-| Nix unstable | `5.8.3` | ✅ latest |
-| Void | `5.8.3` | ✅ latest |
-| Alpine edge | `5.8.3` | ✅ latest |
-| openSUSE Tumbleweed | `5.8.3` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for kustomize lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kustomize` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -105,4 +87,4 @@ Install metadata for kustomize lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:32:08Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:17:21Z._
